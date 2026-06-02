@@ -4,7 +4,7 @@ import SwiftUI
 struct S7ManagerApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppContainerView()
         }
     }
 }
